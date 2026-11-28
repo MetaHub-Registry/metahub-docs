@@ -33,6 +33,11 @@ in the UI and try with standard OCI tooling.
 
     Mirroring and caching upstream images on demand, per profile.
 
+-   :material-database: **[Object Store](object-store.md)**
+
+    What the registry needs from S3, which backends are supported, and how to
+    back up and move blob and manifest storage.
+
 -   :material-ip-network: **[Profile Resolution](profile-resolution.md)**
 
     Assigning the pull profile from the client's IP — headless nodes get

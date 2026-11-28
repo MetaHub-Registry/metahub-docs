@@ -74,6 +74,7 @@ nav:
       - Profile Extension v1: profile-spec.md
       - Trust Model: trust-model.md
       - API: api.md
+  - Operations: object-store.md
   - Agent Environment: outfitter.md
   - Waldur Integration: waldur-integration.md
 
