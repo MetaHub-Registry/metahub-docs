@@ -3,7 +3,8 @@
 MkDocs Material documentation site for MetaHub — the conference demo
 walkthroughs (small images, layer manipulations, ORAS artefacts).
 
-Served at **docs.metahub-registry.org** (prod) and **docs.dev.example.com** (dev).
+Served at **docs.metahub-registry.org** once the hosting change lands. Until
+then, read the pages directly in `docs/` on GitHub.
 
 ## Source layout
 

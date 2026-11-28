@@ -10,6 +10,11 @@ in the UI and try with standard OCI tooling.
 
 <div class="grid cards" markdown>
 
+-   :material-rocket-launch: **[Quickstart](quickstart.md)**
+
+    Five minutes from a clean machine: one command, published images, and a
+    registry answering on localhost.
+
 -   :material-image-multiple: **[Small Images](small-images.md)**
 
     How layers compose into manifests, and how a single tag resolves across
