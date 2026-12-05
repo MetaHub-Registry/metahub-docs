@@ -5,6 +5,10 @@ walkthroughs (small images, layer manipulations, ORAS artefacts).
 
 Served at **docs.metahub-registry.org** (prod) and **docs.metahub-dev.hvk** (dev).
 
+Part of [MetaHub Registry](https://github.com/MetaHub-Registry) — a profile-aware
+OCI registry.
+[Quickstart](https://docs.metahub-registry.org/quickstart/)
+
 ## Source layout
 
 ```
